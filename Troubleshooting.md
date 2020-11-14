@@ -14,3 +14,6 @@ Re-do the steps for installing the libusbK driver via Zadig, then re-apply a lib
 
 A Switch needs at least 1.5A of current provided to it over a USB port to charge faster than it discharges. If your computer does not have a USB-C port, you may need to invest into a powered USB hub that can supply 1.5A (7.5W) through a data port.
 
+**TradeCord doesn't apply user-set trainer info!**
+
+Enable "AllowTrainerDataOverride" in SysBot settings under "Legality".
