@@ -37,7 +37,3 @@ To perform `Skip`:
 **Q: Seed result output is for the wrong den!**
 
 **A: Assuming `DenID` and `DenType` are correct, turn off anything that could affect RAM (such as EdiZon or CaptureSight) and reboot.**
-
-**Q: I'm searching for a promo den seed but it shows the old promo!**
-
-**A: I'm using an embedded Json for distribution raid encounters because the offset doesn't seem reliable. I will update soon.**
