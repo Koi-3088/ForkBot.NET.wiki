@@ -55,7 +55,12 @@ My dumbest and messiest project so far. Users can "catch" wild Pokémon, breed r
 
 * **`$buddy <id>`** - Will set the specified catch ID as your active buddy.
 
-* **`$nickname <some text>`** - Will nickname an active buddy. 
+* **`$nickname <some text>`** - Will nickname an active buddy.
+
+* **`$du <user ID>`** - Owner command that will delete the specified user (files and user configuration entry). This cannot be reversed.
+
+* **`$mc <user mention>`** - Sudo command that will un-mute the mentioned user if they tripped the self-bot detection and failed to react.
+
 
 **Filters:** Filters were added to further narrow down searches. There are two: `=shiny` and `=ball`. For example, `$list Gardevoir =shiny =love` will display only shiny Gardevoirs in a Love Ball.
 
