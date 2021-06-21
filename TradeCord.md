@@ -15,41 +15,47 @@ My dumbest and messiest project so far. Users can "catch" wild Pokémon, breed r
 
 **Commands:**
 
-**`$catch / $k`** - Will "catch" a random Pokémon with an optional (but highly recommended) cool down.
+* **`$catch / $k`** - Will "catch" a random Pokémon with an optional (but highly recommended) cool down.
 
-**`$tc <catch id> / $tc <link code> <catch id>`** - Trade a catch. File will be moved to a backup folder just in case.
+* **`$tc <catch id> / $tc <link code> <catch id>`** - Trade a catch. File will be moved to a backup folder just in case.
 
-**`$tis`** - Set custom trainer info via an attached `.pk8` file. Type `$tis`, attach a file, send as one message. Bot will automatically set trainer info.
+* **`$tis`** - Set custom trainer info via an attached `.pk8` file. Type `$tis`, attach a file, send as one message. Bot will automatically set trainer info.
 
-**`$ti`** - Display currently set trainer info.
+* **`$ti`** - Display currently set trainer info.
 
-**`$list <name/shinies/all/egg/ball> / $l <name/shinies/all/egg/ball>`** - Displays a list of specific species or a list of shinies a user has.
+* **`$list <name/shinies/all/egg/ball> / $l <name/shinies/all/egg/ball>`** - Displays a list of specific species or a list of shinies a user has.
 
-**`$dc`** - Display daycare.
+* **`$dc`** - Display daycare.
 
-**`$dc w <catch id or "all"> / $dc withdraw <catch id or "all">`** - Withdraw a specific Pokémon from daycare, or withdraw everything.
+* **`$dc w <catch id or "all"> / $dc withdraw <catch id or "all">`** - Withdraw a specific Pokémon from daycare, or withdraw everything.
 
-**`$dc d <catch id> / $dc deposit <catch id>`** - Deposit a specific Pokémon to daycare.
+* **`$dc d <catch id> / $dc deposit <catch id>`** - Deposit a specific Pokémon to daycare.
 
-**`$release <catch id> / $r <catch id>`** - Release a specific Pokémon. File will be deleted.
+* **`$release <catch id> / $r <catch id>`** - Release a specific Pokémon. File will be deleted.
 
-**`$massrelease <optional species-form, cherish or shiny>/ $mr <optional species-form, cherish or shiny>`** - Will release everything that's not shiny, not a Ditto, not in a Cherish Ball, not in favorites, and not in daycare. If species and/or form specified, will release just that (still obeys prior criteria). Files will be deleted.
+* **`$massrelease <optional species-form, cherish or shiny>/ $mr <optional species-form, cherish or shiny>`** - Will release everything that's not shiny, not a Ditto, not in a Cherish Ball, not in favorites, and not in daycare. If species and/or form specified, will release just that (still obeys prior criteria). Files will be deleted.
 
-**`$info <catch id> / $i <catch id>`** - Displays a Showdown set for a specific Pokémon.
+* **`$info <catch id> / $i <catch id>`** - Displays a Showdown set for a specific Pokémon.
 
-**`$gift <catch id> <@user> / $g <catch id> <@user>`** - Gift a Pokémon to another user. If the receiving user has fewer than 10 Dex completions and hasn't registered the Pokémon being gifted, it will be registered to their Dex.
+* **`$gift <catch id> <@user> / $g <catch id> <@user>`** - Gift a Pokémon to another user. If the receiving user has fewer than 10 Dex completions and hasn't registered the Pokémon being gifted, it will be registered to their Dex.
 
-**`$fav`** - Displays a list of favorite Pokémon.
+* **`$fav`** - Displays a list of favorite Pokémon.
 
-**`$fav <catch id>`** - Adds a Pokémon to favorites (or removes it if it's already added to favorites). Favorite Pokémon cannot be released or mass released.
+* **`$fav <catch id>`** - Adds a Pokémon to favorites (or removes it if it's already added to favorites). Favorite Pokémon cannot be released or mass released.
 
-**`$dex <optional "missing" parameter>`** - Shows your TradeCordDex progress (catches, level), or a list of Pokémon you haven't caught yet. Whenever a full dex is completed, level is increased. Levels can be used as points for perk selection.
+* **`$dex <optional "missing" parameter>`** - Shows your TradeCordDex progress (catches, level), or a list of Pokémon you haven't caught yet. Whenever a full dex is completed, level is increased. Levels can be used as points for perk selection.
 
-**`$perks`** - Display available perks and point investment into each one.
+* **`$perks`** - Display available perks and point investment into each one.
 
-**`$perks <clear, or perks you want to add for each level point>`** - `$perks clear` will remove all assigned points for redistribution. `$perks shiny, shiny, shiny, shiny, shiny` will add 5 points (if available) to overall shiny chance.
+* **`$perks <clear, or perk and amount of points>`** - `$perks clear` will remove all assigned points for redistribution. `$perks shinyboost 5` will add 5 points (if available) to overall shiny chance.
 
-**`$boost <Pokémon>`** - Will boost the catch rate of a particular Pokémon, if at least one `SpeciesBoost` perk has been added. `$boost Charizard` would slightly increase the chance of Charizard appearing.
+* **`$boost <Pokémon>`** - Will boost the catch rate of a particular Pokémon, if at least one `SpeciesBoost` perk has been added. `$boost Charizard` would slightly increase the chance of Charizard appearing.
+
+* **`$buddy`** - Will display active buddy if you have one. If the buddy is an egg, it will hatch after a little while.
+
+* **`$buddy <id>`** - Will set the specified catch ID as your active buddy.
+
+* **`$nickname <some text>`** - Will nickname an active buddy. 
 
 **Filters:** Filters were added to further narrow down searches. There are two: `=shiny` and `=ball`. For example, `$list Gardevoir =shiny =love` will display only shiny Gardevoirs in a Love Ball.
 
