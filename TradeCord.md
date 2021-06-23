@@ -57,7 +57,7 @@ My dumbest and messiest project so far. Users can "catch" wild Pokémon, breed r
 
 * **`$buddy remove`** - Will remove the active buddy.
 
-* **`$nickname <some text>`** - Will nickname an active buddy.
+* **`$nickname <some text, or "clear">`** - Will nickname an active buddy. If keyword "clear" is used, it will remove the nickname.
 
 * **`$du <user ID>`** - Owner command that will delete the specified user (files and user configuration entry). This cannot be reversed.
 
