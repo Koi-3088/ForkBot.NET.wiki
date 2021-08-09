@@ -41,13 +41,13 @@ My dumbest and messiest project so far. Users can "catch" wild Pokémon, breed r
 
 * **`$fav`** - Displays a list of favorite Pokémon.
 
-* **`$fav <catch id>`** - Adds a Pokémon to favorites (or removes it if it's already added to favorites). Favorite Pokémon cannot be released or mass released.
+* **`$fav <catch id or "clear">`** - Adds a Pokémon to favorites (or removes it if it's already added to favorites). If keyword "clear" is entered, it will unfavorite everything. Favorite Pokémon cannot be released or mass released.
 
 * **`$dex <optional "missing" parameter>`** - Shows your TradeCordDex progress (catches, level), or a list of Pokémon you haven't caught yet. Whenever a full dex is completed, level is increased. Levels can be used as points for perk selection.
 
 * **`$perks`** - Display available perks and point investment into each one.
 
-* **`$perks <clear, or perk and amount of points>`** - `$perks clear` will remove all assigned points for redistribution. `$perks shinyboost 5` will add 5 points (if available) to overall shiny chance.
+* **`$perks <clear, or perk and amount of points>`** - `$perks clear` will remove all assigned points for redistribution. `$perks cherishboost 5` will add 5 points (if available) to overall mystery gift roll chance.
 
 * **`$boost <Pokémon>`** - Will boost the catch rate of a particular Pokémon, if at least one `SpeciesBoost` perk has been added. `$boost Charizard` would slightly increase the chance of Charizard appearing.
 
@@ -59,13 +59,32 @@ My dumbest and messiest project so far. Users can "catch" wild Pokémon, breed r
 
 * **`$nickname <some text, or "clear">`** - Will nickname an active buddy. If keyword "clear" is used, it will remove the nickname.
 
+* **`$evolve <optional parameter with item name or Alcremie form>`** - Will evolve your active buddy, if applicable. To use an evolution item, specify an item name. To specify an Alcremie form if evolving Milcery, type in the form (e.g. `Ice Stone` for a usable item, `Caramel Swirl` for an Alcremie form; e.g. `$evolve galarica cuff` to evolve a Slowpoke-Galar to Slowbro-Galar).
+
+* **`$giveitem <item name>`** - Will give an item for your buddy to hold. Some evolutions require held items (e.g. `$giveitem ice stone`).
+
+* **`$takeitem`** - If your buddy is holding an item, it will remove it and place it back to your "pouch".
+
+* **`$giftitem <item name> <item count> <user mention>`** - Will gift an X amount of a specified item to the mentioned user (e.g. `$giftitem ice stone 5 @user`).
+
+* **`$itemlist/$il <item name or "all">`** - Similarly to `$list`, it will display items in your "pouch" (e.g. `$list ice stone`).
+
+* **`$dropitem/$drop <item name or "all"`** - Will remove all of the specified item, or every single item you have (e.g. `$drop ice stone`).
+
+* **`$timezone/$tz <UTC time offset>`** - Will set the UTC time offset to the specified value. Can find out your offset by subtracting the local time from standard UTC time (e.g. `$tz -5`).
+
+***
+**Sudo/Owner commands:**
+
 * **`$du <user ID>`** - Owner command that will delete the specified user (files and user configuration entry). This cannot be reversed.
 
 * **`$mc <user mention>`** - Sudo command that will un-mute the mentioned user if they tripped the self-bot detection and failed to react.
-
+***
 
 **Filters:** Filters were added to further narrow down searches. There are two: `=shiny` and `=ball`. For example, `$list Gardevoir =shiny =love` will display only shiny Gardevoirs in a Love Ball.
 
 **Note on daycare:** You can deposit two Dittos to "breed" random Pokémon, a Ditto and a Pokémon that can be an egg, or two of the same evolution line Pokémon can be eggs to "breed" specific Pokémon. Both parents have a 50% chance to pass their ball, and egg shiny chance is increased if both parents are shiny. I know, none of this makes sense.
+
+**Note on evolutions:** While they loosely follow the in-game rules, some have been simplified and adapted for Discord use. I'll leave it up to you to discover some. 
 
 Some command examples: `$list Tapu Lele`, `$list Vulpix-Alola =shiny`, `$g 100 @SomeUser`.
