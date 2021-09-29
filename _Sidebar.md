@@ -8,6 +8,7 @@
    * [DenBot](https://github.com/Koi-3088/ForkBot.NET/wiki/DenBot)
    * [TradeCord](https://github.com/Koi-3088/ForkBot.NET/wiki/TradeCord)
    * [CurryBot](https://github.com/Koi-3088/ForkBot.NET/wiki/CurryBot)
+   * [BoolBot](https://github.com/Koi-3088/ForkBot.NET/wiki/BoolBot)
 1. [Miscellaneous](https://github.com/Koi-3088/ForkBot.NET/wiki/Other-Bot-Summaries)
    * [SeedCheck](https://github.com/Koi-3088/ForkBot.NET/wiki/SeedCheck)
    * [StopConditions](https://github.com/Koi-3088/ForkBot.NET/wiki/StopConditions)
