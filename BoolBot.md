@@ -10,7 +10,7 @@ BoolBot will allow you to set and reset certain in game flags that do not requir
 
 - To skip for a particular location: specify your location.
 
-- Setup: 
+**Setup**: 
 
 * Date/Time Sync must be on in your System Settings
 
