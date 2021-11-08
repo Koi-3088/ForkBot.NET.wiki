@@ -3,6 +3,7 @@
 1. [Bot Summaries](https://github.com/Koi-3088/ForkBot.NET/wiki/Bot-Summaries)
    * [TradeBot](https://github.com/Koi-3088/ForkBot.NET/wiki/TradeBot)
    * [RaidBot](https://github.com/Koi-3088/ForkBot.NET/wiki/RaidBot)
+   * [RollingRaidBot](https://github.com/Koi-3088/ForkBot.NET/wiki/RollingRaidBot)
    * [LairBot](https://github.com/Koi-3088/ForkBot.NET/wiki/LairBot)
    * [EncounterBot](https://github.com/Koi-3088/ForkBot.NET/wiki/EncounterBot)
    * [DenBot](https://github.com/Koi-3088/ForkBot.NET/wiki/DenBot)
