@@ -1,6 +1,6 @@
-If `SoftLockSpecies` is not None, the bot will stop rolling and host the specified species and softlock via airplane mode.
+If `SoftLockSpecies` is not set to None, the bot will stop rolling and host the specified species and softlock via airplane mode.
 
-If `HardLockSpecies` is not None, the bot will save the game to hardlock and host the specified species.
+If `HardLockSpecies` is not set to None, the bot will save the game to hardlock and host the specified species.
 
 If `GmaxLock` is `True` and `SoftLockSpecies` or `HardLockSpecies` is not None, the bot will look for the specified form.
 
