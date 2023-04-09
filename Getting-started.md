@@ -1,7 +1,7 @@
 A few of the features in this fork requires to work (airplane toggle, faster link code entry and such). 
 
-**To use USB-Botbase:**
-1. Download the ["hybrid" USB-Botbase](https://github.com/Koi-3088/usb-botbase/releases/latest). This "hybrid" version comes with a config file which is set to "usb" by default (just change it to "wifi" if you want, well, WiFi).
+**To use usb-botbase:**
+1. Download [usb-botbase](https://github.com/Koi-3088/usb-botbase/releases/latest). It's a "hybrid", and comes with a config file which is set to "usb" by default (just change it to "wifi" if you want, well, WiFi).
 2. Download and use [Zadig](http://www.unitrunker.com/zadig.html) to install the libusbK driver for your Switch.
 3. Download and install [libusb filters](http://www.mediafire.com/file/wdx5lu4c37sm1cv/libusb-win32-devel-filter-1.2.6.0.exe/file).
 4. Copy the contents of the extracted usb-botbase's folder to the root of your SD card.
